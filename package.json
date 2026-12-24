@@ -1,0 +1,27 @@
+{
+  "name": "ai-agents-mcp",
+  "version": "1.0.0",
+  "description": "An MCP server, an MCP client and an AI agent for a task database",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "tsc",
+    "server": "node src/server.ts",
+    "client": "node src/client.ts",
+    "agent": "node src/agent.ts",
+    "demo": "node src/demo.ts",
+    "test": "node --test",
+    "inspect": "mcp-inspector node src/server.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^2.20.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

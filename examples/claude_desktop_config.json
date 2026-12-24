@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tasks": {
+      "command": "node",
+      "args": ["/full/path/to/ai-agents-mcp/src/server.ts"]
+    }
+  }
+}

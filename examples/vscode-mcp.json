@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "tasks": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${workspaceFolder}/src/server.ts"]
+    }
+  }
+}
